@@ -2,7 +2,7 @@ import time
 from google import genai
 
 # Setup client
-client = genai.Client(api_key="AIzaSyADeYKsa0ZDaCTuZgd61SA-6u057V7ykCs")
+client = genai.Client(api_key="your api key")
 model_id = "gemma-4-31b-it" # Or your preferred Gemma variant
 
 sum_t1 = 0
